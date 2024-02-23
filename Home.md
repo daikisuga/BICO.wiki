@@ -1,4 +1,5 @@
-# Bem Vindo ao BICO!
+# Bem Vindo ao BICO!  
+![Logo BICO](https://github.com/daikisuga/BICO/blob/main/Logo_Bico.png)  
 **_Onde Empregado encontra Empregador!_**
 ## Quem somos?
 Somos uma Empresa dedicada a proporcionar as pessoas um local para postar seus serviços para potencias cliente, também ajudamos esses clientes a obterem estes serviços com pessoas que se encontram próximas a sua localização.  
