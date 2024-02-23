@@ -1,5 +1,6 @@
 # Processos:  
 ## Cadastro  
+![Imagem Cadastro](https://raw.githubusercontent.com/daikisuga/BICO/main/construindo.webp)
 ## Login  
 ## Listar Bico  
 ## Aceitar Bico  
