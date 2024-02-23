@@ -1,2 +1,2 @@
-Welcome to the BICO wiki! 
+Welcome to the BICO wiki!   
 :)
