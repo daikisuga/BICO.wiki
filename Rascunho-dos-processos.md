@@ -4,6 +4,6 @@ Login
 Listar Bico  
 Aceitar Bico  
 Avaliar Trabalhador  
-Avaliar Contratador  
+Avaliar Contratador
 Pagamento
 Denúncia
