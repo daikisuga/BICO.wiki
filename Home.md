@@ -1,9 +1,8 @@
 # Bem Vindo ao BICO!
 **_Onde Empregado encontra Empregador!_**
 ## Quem somos?
-Somos uma Empresa dedicada a proporcionar as pessoas um local para postar seus serviços para potencias cliente, também ajudamos esses clientes a obterem estes serviços com pessoas que se encontram próximas a sua localização.
-Com o nosso **APP** ...
-## Equipe:
+Somos uma Empresa dedicada a proporcionar as pessoas um local para postar seus serviços para potencias cliente, também ajudamos esses clientes a obterem estes serviços com pessoas que se encontram próximas a sua localização.  
+Com o nosso **APP**, clientes pode postar seus serviços para que possam ser contatados por possíveis empregadores. 
 Alan Daiki Suga - 24.122.051-6  
 Jéssica Martins de Jesus - 24.122.007-8  
 Murilo Darce Borges Silva - 24.122.031-8  
