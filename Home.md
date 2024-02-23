@@ -1,1 +1,1 @@
-Welcome to the BICO wiki!
+# Bem Vindo ao BICO!
