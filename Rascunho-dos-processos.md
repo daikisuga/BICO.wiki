@@ -6,7 +6,6 @@ Aceitar Bico
 Avaliar Trabalhador  
 Avaliar Contratador  
 Pagamento  
-Denúncia  
-Calculo de pagamento  
-Chat de interação  
+Denúncia   
+Chat de negociação  
 Filtragem de serviços
