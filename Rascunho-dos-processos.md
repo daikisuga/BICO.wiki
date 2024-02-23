@@ -7,3 +7,5 @@ Avaliar Trabalhador
 Avaliar Contratador  
 Pagamento  
 Denúncia
+Calculo de pagamento
+Chat de interação
