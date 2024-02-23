@@ -4,7 +4,7 @@
 * Pré-condição : Não há
 
 
-### ![Imagem Cadastro](https://raw.githubusercontent.com/daikisuga/BICO/main/construindo.webp)
+### ![Imagem Cadastro](https://github.com/daikisuga/BICO/blob/main/Cadastro.png)
 ### ## Login  
 
 ## Listar Bico  
