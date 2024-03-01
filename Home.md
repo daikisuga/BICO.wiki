@@ -3,7 +3,8 @@
 **_Onde Empregado encontra Empregador!_**
 ## Quem somos?
 Somos uma Empresa dedicada a proporcionar as pessoas um local para postar seus serviços para potencias cliente, também ajudamos esses clientes a obterem estes serviços com pessoas que se encontram próximas a sua localização.  
-Com o nosso **APP**, clientes pode postar seus serviços para que possam ser contatados por possíveis empregadores. 
+## Sobre o APP
+### 
 
 ## Equipe
 Alan Daiki Suga - 24.122.051-6  
