@@ -11,7 +11,7 @@ Nosso app permite que você faça um perfil para facilitar a comunicação entre
 ### Avaliação
 O app tem uma função para avaliar tanto o empregado quanto o empregador, essa função também permite que usuários se certifiquem que eles estão recebendo 
 o melhor serviço e tratamento digno.   
-[Avaliação do Trabalhador](https://github.com/daikisuga/BICO/wiki/Processos#avaliar-trabalhador) [Avaliação do Contratante](https://github.com/daikisuga/BICO/wiki/Rascunho-dos-processos#avaliar-contratador)
+[Avaliação do Trabalhador](https://github.com/daikisuga/BICO/wiki/Processos#avaliar-trabalhador) [Avaliação do Contratante](https://github.com/daikisuga/BICO/wiki/Processos#avaliar-contratador)
 
 ***
 ## Equipe
