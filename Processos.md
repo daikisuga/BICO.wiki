@@ -13,7 +13,7 @@
 ## Listar Bico  
 * Solicitar serviços com preço sugerido pelo contratante
 * Preço sujeito a negociação via chat com o trabalhador 
-![Listar Bico] (https://github.com/daikisuga/BICO/blob/main/ListarBico.png)
+![Listar Bico](https://github.com/daikisuga/BICO/blob/main/ListarBico.png)
 
 
 ## Avaliar Trabalhador  
