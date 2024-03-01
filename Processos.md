@@ -13,6 +13,9 @@
 ## Listar Bico  
 * Solicitar serviços com preço sugerido pelo contratante
 * Preço sujeito a negociação via chat com o trabalhador 
+* Serviços divididos em duas categorias: virtual e manual
+* Sugerir novo valor caso o trabalhador não se conforme com o primeiro valor ofertado
+
 ### ![Listar Bico](https://github.com/daikisuga/BICO/blob/main/ListarBico.png)
 
 
@@ -28,8 +31,6 @@
 
 ## Denúncia   
 
-## Chat de negociação  
-### ![Chat de negociação](https://github.com/daikisuga/BICO/blob/main/ChatBico.png)
 
 ## Filtragem de serviços
 ### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/FiltroBico.png)
