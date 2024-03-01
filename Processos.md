@@ -25,6 +25,7 @@
 ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/PagamentoBico.png) 
 ## Denúncia   
 ## Chat de negociação  
+![Chat de negociação](https://github.com/daikisuga/BICO/blob/main/ChatBico.png)
 ## Filtragem de serviços
 ### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/FiltroBico.png)
 
