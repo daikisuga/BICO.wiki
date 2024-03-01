@@ -18,7 +18,8 @@
 ## Avaliar Trabalhador  
 * Após concluir o trabalho, o contratador avalia o empregado de acordo com a sua satisfação e qualidade do atendimento
 ![Avaliar Trabalhador](https://github.com/daikisuga/BICO/blob/main/Avalia%C3%A7%C3%A3oC.png)
-## Avaliar Contratador  
+## Avaliar Contratador 
+![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/Arquivos/Avalia%C3%A7%C3%A3oT.png) 
 ## Pagamento  
 ## Denúncia   
 ## Chat de negociação  
