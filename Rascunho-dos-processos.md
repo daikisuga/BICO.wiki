@@ -21,6 +21,7 @@
 ## Avaliar Contratador 
 ![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/Arquivos/Avalia%C3%A7%C3%A3oT.png) 
 ## Pagamento  
+![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/PagamentoBico.png) 
 ## Denúncia   
 ## Chat de negociação  
 ## Filtragem de serviços
