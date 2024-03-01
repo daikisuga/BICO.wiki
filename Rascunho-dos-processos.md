@@ -10,8 +10,7 @@
 ## Listar Bico  
 * Solicitar serviços com preço sugerido pelo contratante
 * Preço sujeito a negociação via chat com o trabalhador 
-## Aceitar Bico  
-* Trabalhador aceita uma oferta de serviço já publicado no BICO
+
 
 ## Avaliar Trabalhador  
 * Após concluir o trabalho, o contratador avalia o empregado de acordo com a sua satisfação e qualidade do atendimento
