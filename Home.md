@@ -7,6 +7,12 @@ Somos uma Empresa dedicada a proporcionar as pessoas um local para postar seus s
 ### Perfil
 Nosso app permite que você faça um perfil para facilitar a comunicação entre os clientes do app, nele os usuários colocam seus nome, endereços e currículos.  
 [Cadastro](https://github.com/daikisuga/BICO/wiki/Rascunho-dos-processos#cadastro)
+***
+### Avaliação
+O app tem uma função para avaliar tanto o empregado quanto o empregador, essa função também permite que usuários se certifiquem que eles estão recebendo 
+o melhor serviço e tratamento digno.
+ 
+***
 ## Equipe
 Alan Daiki Suga - 24.122.051-6  
 Jéssica Martins de Jesus - 24.122.007-8  
