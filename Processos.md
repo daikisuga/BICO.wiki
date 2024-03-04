@@ -4,11 +4,11 @@
 * Pré-condição : Não há
 
 
-### ![Imagem Cadastro](https://github.com/daikisuga/BICO/blob/main/CadBico.png)
+### ![Imagem Cadastro](https://github.com/daikisuga/BICO/blob/main/CadastrarBico.png)
 ## Login  
 *
 *
-### ![Imagem Login](https://github.com/daikisuga/BICO/blob/main/LogBico.png)
+### ![Imagem Login](https://github.com/daikisuga/BICO/blob/main/LoginBico.png)
 
 ## Listar Bico  
 * Solicitar serviços com preço sugerido pelo contratante
@@ -27,11 +27,11 @@
 ### ![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/Arquivos/Avalia%C3%A7%C3%A3oT.png) 
 
 ## Pagamento  
-### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/PagamentoBico.png) 
+### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/PagaBico.png) 
 
 ## Denúncia   
 
 
 ## Filtragem de serviços
-### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/FiltroBico.png)
+### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/FiltragemBico.png)
 
