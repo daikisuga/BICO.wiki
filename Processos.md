@@ -6,7 +6,7 @@
 
 ### ![Imagem Cadastro](https://github.com/daikisuga/BICO/blob/main/CadastrarBico.png)
 ## Login  
-*
+* Realizar o login e então liberar o acesso a conta.
 *
 ### ![Imagem Login](https://github.com/daikisuga/BICO/blob/main/LoginBico.png)
 
