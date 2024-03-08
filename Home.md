@@ -14,6 +14,15 @@ o melhor serviço e tratamento digno.
 [Avaliação do Trabalhador](https://github.com/daikisuga/BICO/wiki/Processos#avaliar-trabalhador) [Avaliação do Contratante](https://github.com/daikisuga/BICO/wiki/Processos#avaliar-contratador)
 
 ***
+### Denúncia
+Usuários podem reportar casos de má conduta em uma área especifica do app, nela eles podem descrever a situação e uma investigação será iniciada para averiguar se a denuncia é verdadeira. Em caso positivo o usuário infrator será banido e, se necessário, as autoridades são contatadas. Em caso negativo o denunciante será investigado e em caso de múltiplas denuncias falsas ele será banido do app.   
+[Denúncia](https://github.com/daikisuga/BICO/wiki/Processos#den%C3%BAncia)
+
+***
+### Pagamento
+Todos os pagamentos são feitos pelo site, garantindo praticidade e segurança para ambos empregado e empregador.    
+[Pagamento](https://github.com/daikisuga/BICO/wiki/Processos#pagamento)
+
 ## Equipe
 Alan Daiki Suga - 24.122.051-6  
 Jéssica Martins de Jesus - 24.122.007-8  
