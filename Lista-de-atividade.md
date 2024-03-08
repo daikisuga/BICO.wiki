@@ -2,6 +2,10 @@
 + Inserir informações
 + Inserir Login
 + Listar BICO 
++ Descrever o trabalho ofertado
++ Definir preço
++ Selecionar a categoria do trabalho
++ Publicar anúncio
 + Aceitar BICO
 + Realizar serviço
 + Inserir parâmetros de busca
