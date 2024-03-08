@@ -34,7 +34,7 @@
 
 ## Denúncia   
 * Caso haja algum desentendimento entre alguma das partes e acabou por não ser solucionado, o usuário pode vir a denunciar o infrator, para assim caso um mesmo usuário possua muitas denuncias, o mesmo receberá uma punição que poderá vir a resultar em um banimento permanente da plataforma.
-* Pré-condição: Possuir um cadastro, serviço concluído em andamento, concluído ou.
+* Pré-condição: Possuir um cadastro, serviço concluído em andamento, concluído ou não.
 
 ## Filtragem de serviços
 * Definir o raio de distância máxima para buscar bico
