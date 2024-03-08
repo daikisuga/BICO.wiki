@@ -1,6 +1,6 @@
 # Usuário
-+ Cadastrar
-+ Realizar Login
++ Inserir informações
++ Inserir Login
 + Listar BICO 
 + Aceitar BICO
 + Realizar serviço
