@@ -4,7 +4,6 @@
 * Pré-condição : Não há
 
 
-### ![Imagem Cadastro](https://github.com/daikisuga/BICO/blob/main/CadastrarBico.png)
 ## Login  
 * Realizar o login e então liberar o acesso a conta.
 *
