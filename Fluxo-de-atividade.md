@@ -1,25 +1,26 @@
 ## Cadastro
 ### ![Imagem Cadastro](https://github.com/daikisuga/BICO/blob/main/CadastrarBico.png)
 
+
 ## Login
 ### ![Imagem Login](https://github.com/daikisuga/BICO/blob/main/LoginBico.png)
 
 
 ## Listar Bico  
-
-
 ### ![Listar Bico](https://github.com/daikisuga/BICO/blob/main/ListarBico.png)
 
 
 ## Avaliar Trabalhador  
-
 ### ![Avaliar Trabalhador](https://github.com/daikisuga/BICO/blob/main/Avalia%C3%A7%C3%A3oC.png)
+
 
 ## Avaliar Contratador 
 ### ![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/Arquivos/Avalia%C3%A7%C3%A3oT.png) 
 
+
 ## Pagamento  
 ### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/PagaBico.png) 
+
 
 ## Denúncia   
 
