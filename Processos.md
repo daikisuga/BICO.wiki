@@ -6,7 +6,6 @@
 ## Login  
 * Realizar o login e então liberar o acesso a conta.
 * Pré-condição: Possuir um cadastro valido.
-### ![Imagem Login](https://github.com/daikisuga/BICO/blob/main/LoginBico.png)
 
 ## Listar Bico  
 * Solicitar serviços com preço sugerido pelo contratante.
