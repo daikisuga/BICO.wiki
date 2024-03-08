@@ -19,7 +19,7 @@
 
 
 ## Pagamento  
-### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/PagaBico.png) 
+### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/Arquivos/PagamentoBico.drawio.png) 
 
 
 ## Denúncia   
