@@ -1,6 +1,6 @@
 # Cliente
 + Acessa o aplicativo e realizar o cadastro, inserindo informações pessoais e endereço 
-+ Criar um anúncio de trabalho detalhando o que deve ser solucionado e publicar foto para contextualização
++ Listar BICO 
 + Anunciar atividades que o usuário pode realizar e delimitar a área que pretende atender
 + Buscar serviços
 + Definir filtro de região, preço ou tipo de trabalho (manual, virtual, etc)
