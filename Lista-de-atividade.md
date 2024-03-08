@@ -1,22 +1,29 @@
-# Cliente
-+ Acessa o aplicativo e realizar o cadastro, inserindo informações pessoais e endereço 
+# Usuário
++ Cadastrar
++ Realizar Login
 + Listar BICO 
-+ Anunciar atividades que o usuário pode realizar e delimitar a área que pretende atender
-+ Buscar serviços
-+ Definir filtro de região, preço ou tipo de trabalho (manual, virtual, etc)
-+ Renegociar o valor com o cliente em caso de não concordar com o preço sugerido anteriormente
-+ Agendar um de encontro para prestação de serviço
-+ Aguardar a conclusão do serviço
++ Aceitar BICO
++ Realizar serviço
++ Inserir parâmetros de busca
++ Buscar por resultados relevantes
 + Realizar pagamento no aplicativo utilizando o método preferido pelo cliente
 + Avaliar Trabalhador e Cliente
++ Denúncia
++ Selecionar motivo de denúncia
++ Inserir detalhes da denúncia
+
 
 # Bico
-+ Manter o registro de anúncios e de trabalhadores
-+ Atualizar o histórico dos usuários após cada serviço realizado
-+ Manter o histórico de conversa entre cliente e trabalhador
-+ Organizar anúncios de acordo com o filtro de cada usuário
-+ Apurar denúncias
-+ Processar o pagamento e gerar comprovante para os usuários
-+ Após concluir o serviço, tirar o anúncio de circulação da rede
++ Cadastrar informações de novos usuários
++ Validar informações de login
++ Atualizar histórico dos usuários
++ Adicionar avaliação ao perfil
++ Adicionar comentário ao perfil
++ Buscar por resultados relevantes de acordo com filtro de busca do usuário
++ Apurar informações de denúncia
++ Detectar discrepância no pagamento e banir automaticamente usuários infratores
++ Receber confirmação de pagamento
++ Gerar comprovante de pagamento
+
 
 
