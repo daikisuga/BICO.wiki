@@ -34,5 +34,6 @@
 * Pré-condição: Possuir um cadastro, serviço concluído em andamento, concluído ou não.
 
 ## Filtragem de serviços
-* Definir o raio de distância máxima para buscar bico
+* Definir o raio de distância máxima para buscar bico.
+* Pré-condição: Possuir um cadastro.
 
