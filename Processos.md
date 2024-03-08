@@ -2,8 +2,6 @@
 ## Cadastro  
 * Realizar cadastro para o usuário conseguir acesso ao BICO.
 * Pré-condição: Não existe pré-condição.
-### ![Imagem Cadastro](https://github.com/daikisuga/BICO/blob/main/CadastrarBico.png)
-
 
 ## Login  
 * Realizar o login e então liberar o acesso a conta.
