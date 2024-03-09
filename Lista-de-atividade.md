@@ -1,33 +1,54 @@
 # Usuário
+
+cadastro:
 + Inserir informações
+
+login:
 + Inserir Login
-+ Listar BICO 
-+ Descrever o trabalho ofertado
-+ Definir preço
-+ Selecionar a categoria do trabalho
-+ Publicar anúncio
-+ Aceitar BICO
-+ Realizar serviço
+lista bico:  
++ 
+
+avaliar trabalhador:  
++ Entra no perfil do Contratado
++ Entra na área de avaliação
++ Avalie o Serviço
++ Comente sobre Serviço
+
+avaliar contratante:  
++ Entra no perfil do Contratante
++ Entre na área de avaliação
++ Avalie o Contratante
++ Comente sobre Contratante  
+
+pagamento:  
++  
+
+denuncia:  
++ Acessar página de outro Usuário
++ Selecionar motivo de denúncias
++ Inserir Detalhes
+filtragem de serviços:  
 + Inserir parâmetros de busca
-+ Buscar por resultados relevantes
-+ Realizar pagamento no aplicativo utilizando o método preferido pelo cliente
-+ Avaliar Trabalhador e Cliente
-+ Denúncia
-+ Selecionar motivo de denúncia
-+ Inserir detalhes da denúncia
 
 
 # Bico
-+ Cadastrar informações de novos usuários
-+ Validar informações de login
-+ Atualizar histórico dos usuários
+cadastro:  
++ Cadastrar informações
+login:  
++ Validar Login
+lista bico:  
++
+avaliar trabalhador/contratador:
 + Adicionar avaliação ao perfil
 + Adicionar comentário ao perfil
-+ Buscar por resultados relevantes de acordo com filtro de busca do usuário
-+ Apurar informações de denúncia
-+ Detectar discrepância no pagamento e banir automaticamente usuários infratores
-+ Receber confirmação de pagamento
-+ Gerar comprovante de pagamento
+pagamento:  
++  
+denuncia:  
++ Apurar informações
++ Banir automaticamente o usuário
+filtragem de serviços:  
++ Buscar por resultados relevantes
+
 
 
 
