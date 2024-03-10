@@ -1,5 +1,5 @@
 ## Cadastro
-### ![Imagem Cadastro](https://github.com/daikisuga/BICO/blob/main/CadastrarBico.png)
+### ![Imagem Cadastro](https://github.com/daikisuga/BICO/blob/main/Arquivos/CadBico%20(1).jpg)
 
 
 ## Login
@@ -26,4 +26,4 @@
 ### ![Imagem Denuncia](https://github.com/daikisuga/BICO/blob/main/DenunciaBico.png)
 
 ## Filtragem de serviços
-### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/FiltragemBico.png)
+### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/Arquivos/FiltroBico.jpg)
