@@ -23,7 +23,7 @@
 
 
 ## Denúncia   
-### ![Imagem Denuncia](https://github.com/daikisuga/BICO/blob/main/DenunciaBico.png)
+### ![Imagem Denuncia](https://github.com/daikisuga/BICO/blob/main/Arquivos/BicoDenuncia%20(1).jpg)
 
 ## Filtragem de serviços
 ### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/Arquivos/FiltroBico.jpg)
