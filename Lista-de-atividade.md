@@ -36,14 +36,18 @@ cadastro:
 + Cadastrar informações
 login:  
 + Validar Login
+
 lista bico:  
-+
++  
+
 avaliar trabalhador/contratador:
 + Adicionar avaliação ao perfil
-+ Adicionar comentário ao perfil
++ Adicionar comentário ao perfil  
+
 pagamento:  
 +  
-denuncia:  
+denuncia: 
+ 
 + Apurar informações
 + Banir automaticamente o usuário
 filtragem de serviços:  
