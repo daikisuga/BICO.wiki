@@ -3,7 +3,7 @@
 
 
 ## Login
-### ![Imagem Login](https://github.com/daikisuga/BICO/blob/main/LoginBico.png)
+### ![Imagem Login](https://github.com/daikisuga/BICO/blob/main/Arquivos/LogBico.jpg)
 
 
 ## Listar Bico  
