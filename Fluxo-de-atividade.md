@@ -11,11 +11,11 @@
 
 
 ## Avaliar Trabalhador  
-### ![Avaliar Trabalhador](https://github.com/daikisuga/BICO/blob/main/Avalia%C3%A7%C3%A3oC.png)
+### ![Avaliar Trabalhador](https://github.com/daikisuga/BICO/blob/main/Arquivos/Avalia%C3%A7%C3%A3oT.jpg)
 
 
 ## Avaliar Contratador 
-### ![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/Arquivos/Avalia%C3%A7%C3%A3oT.png) 
+### ![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/Arquivos/Avalia%C3%A7%C3%A3o.jpg) 
 
 
 ## Pagamento  
