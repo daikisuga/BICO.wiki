@@ -19,7 +19,7 @@
 
 
 ## Pagamento  
-### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/Arquivos/Captura%20de%20tela%202024-03-10%20160429.png) 
+### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/Arquivos/BICO.jpg) 
 
 
 ## Denúncia   
