@@ -7,7 +7,7 @@
 
 
 ## Listar Bico  
-### ![Listar Bico](https://github.com/daikisuga/BICO/blob/main/ListarBico.png)
+### ![Listar Bico](https://github.com/daikisuga/BICO/blob/main/ListaBico.png)
 
 
 ## Avaliar Trabalhador  
