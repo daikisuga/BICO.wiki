@@ -1,4 +1,4 @@
-# Usuário
+# Cliente
 
 Cadastro:
 + Inserir informações
@@ -13,10 +13,10 @@ Listar bico:
 + Selecionar a categoria do trabalho(Virtual ou virtual)
 + Publicar Anúncio
 + Aguardar alguém aceitar
-+ Avalia o trabalhador
++ Avalia o prestador de serviço
 
-Avaliar trabalhador:  
-+ Entra no perfil do Contratado
+Avaliar prestador de serviço:  
++ Entra no perfil do prestador de serviço
 + Entra na área de avaliação
 + Avalie o Serviço
 + Comente sobre Serviço
@@ -26,7 +26,7 @@ Pagamento:
 + Aguarda confirmação
 
 Denúncia:  
-+ Acessar página de outro Usuário
++ Acessar página de outro cliente
 + Selecionar motivo de denúncias
 + Inserir Detalhes
 filtragem de serviços:  
@@ -35,7 +35,7 @@ filtragem de serviços:
 Filtragem de serviços:
 + Inserir parâmetros de busca
 
-# Trabalhador
+# Prestador de serviço
 
 Listar Bico:
 + Negocia novo valor
@@ -43,11 +43,11 @@ Listar Bico:
 + Realiza o serviço
 + Avalia o cliente
 
-Avaliar contratador:  
-+ Entra no perfil do Contratante
+Avaliar cliente:  
++ Entra no perfil do cliente
 + Entre na área de avaliação
-+ Avalie o Contratante
-+ Comente sobre Contratante  
++ Avalie o cliente
++ Comente sobre cliente  
 
 Pagamento:
 + Receber fundos pela conta do Bico
@@ -60,7 +60,7 @@ Cadastro:
 Login:  
 + Validar Login
 
-Avaliar trabalhador/contratador:
+Avaliar prestador de serviço/cliente:
 + Adicionar avaliação ao perfil
 + Adicionar comentário ao perfil  
 
@@ -70,7 +70,7 @@ Pagamento:
 
 Denúncia: 
 + Apurar informações
-+ Banir automaticamente o usuário
++ Banir automaticamente o cliente
 filtragem de serviços:  
 + Buscar por resultados relevantes
 
