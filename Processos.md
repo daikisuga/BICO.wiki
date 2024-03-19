@@ -1,6 +1,6 @@
 # Processos:  ## 
 ## Cadastro  
-* Realizar cadastro para o usuário conseguir acesso ao BICO.
+* Realizar cadastro para o cliente conseguir acesso ao BICO.
 * Pré-condição: Não existe pré-condição.
 
 ## Login  
@@ -9,12 +9,12 @@
 
 ## Listar Bico  
 * Solicitar serviços com preço sugerido pelo contratante.
-* Preço sujeito a negociação via chat com o trabalhador.
+* Preço sujeito a negociação via chat com o prestador de serviço.
 * Serviços divididos em duas categorias: virtual e manual.
-* Sugerir novo valor caso o trabalhador não se conforme com o primeiro valor ofertado.
+* Sugerir novo valor caso o prestador de serviço não se conforme com o primeiro valor ofertado.
 
 
-## Avaliar Trabalhador  
+## Avaliar prestador de serviço  
 * Após concluir o trabalho, o contratador avalia o empregado de acordo com a sua satisfação e qualidade do atendimento.
 * Pré-condição: Possuir um cadastro, serviço concluído.
 
@@ -30,7 +30,7 @@
 
 
 ## Denúncia   
-* Caso haja algum desentendimento entre alguma das partes e acabou por não ser solucionado, o usuário pode vir a denunciar o infrator, para assim caso um mesmo usuário possua muitas denuncias, o mesmo receberá uma punição que poderá vir a resultar em um banimento permanente da plataforma.
+* Caso haja algum desentendimento entre alguma das partes e acabou por não ser solucionado, o cliente pode vir a denunciar o infrator, para assim caso um mesmo cliente possua muitas denuncias, o mesmo receberá uma punição que poderá vir a resultar em um banimento permanente da plataforma.
 * Pré-condição: Possuir um cadastro, serviço concluído em andamento, concluído ou não.
 
 ## Filtragem de serviços
