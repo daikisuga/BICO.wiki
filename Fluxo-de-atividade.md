@@ -10,11 +10,11 @@
 ### ![Listar Bico](https://github.com/daikisuga/BICO/blob/main/ListaBico.png)
 
 
-## Avaliar Trabalhador  
+## Avaliar Prestador de serviço  
 ### ![Avaliar Trabalhador](https://github.com/daikisuga/BICO/blob/main/Arquivos/Avalia%C3%A7%C3%A3oT%20(1).jpg)
 
 
-## Avaliar Contratador 
+## Avaliar Cliente 
 ### ![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/Avalia%C3%A7%C3%A3o.png) 
 
 
