@@ -1,5 +1,10 @@
 # Jéssica Martins de Jesus RA 22.124.096-3
-# Listar Serviço
+## Listar Serviço
 ![AnuncioP1](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Anunciar%20Bico.png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Anunciar%20descri%C3%A7%C3%A3o%20e%20Pagamento.png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Bico%20Cadastrado.png)
+## Pagamento
+![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20(1).png)
+![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20(2).png)
+![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20(3).png)
+
