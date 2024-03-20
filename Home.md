@@ -7,6 +7,6 @@ Somos uma Empresa dedicada a proporcionar as pessoas um local para postar seus s
 
 ## Equipe
 Alan Daiki Suga - 24.122.051-6  
-Jéssica Martins de Jesus - 24.122.007-8  
+Jéssica Martins de Jesus - 22.124.096-3  
 Murilo Darce Borges Silva - 24.122.031-8  
 Rodrigo Simões Ruy - 24.122.092-0  
