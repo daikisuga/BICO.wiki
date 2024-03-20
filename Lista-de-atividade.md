@@ -10,7 +10,7 @@ Listar bico:
 + Listar Bico
 + Descrever o trabalho ofertado
 + Definir preço
-+ Selecionar a categoria do trabalho(Virtual ou virtual)
++ Selecionar a categoria do trabalho(físico ou virtual)
 + Publicar Anúncio
 + Aguardar alguém aceitar
 + Avalia o prestador de serviço
