@@ -4,7 +4,8 @@
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Anunciar%20descri%C3%A7%C3%A3o%20e%20Pagamento.png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Bico%20Cadastrado.png)
 ## Pagamento
-![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20(1).png)
-![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20(2).png)
-![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20(3).png)
+![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento.png)
+![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20forma.png)
+![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20Cart%C3%A3o.png)
+![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix.png)
 
