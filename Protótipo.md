@@ -10,4 +10,12 @@
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20Cart%C3%A3o%20(1).png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix.png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix%20(1).png)
+### Rodrigo Simões Ruy RA 24.122.092-0  
+## Cadastro  
+
+## Login  
+
+## Denúncia  
+
+## Filtragem de Serviços  
 
