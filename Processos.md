@@ -8,24 +8,24 @@
 * Pré-condição: Possuir um cadastro valido.
 
 ## Listar Bico  
-* Solicitar serviços com preço sugerido pelo contratante.
+* Solicitar serviços com preço sugerido pelo cliente.
 * Preço sujeito a negociação via chat com o prestador de serviço.
 * Serviços divididos em duas categorias: virtual e manual.
 * Sugerir novo valor caso o prestador de serviço não se conforme com o primeiro valor ofertado.
 
 
 ## Avaliar prestador de serviço  
-* Após concluir o trabalho, o contratador avalia o empregado de acordo com a sua satisfação e qualidade do atendimento.
+* Após concluir o trabalho, o cliente avalia o prestador de serviço de acordo com a sua satisfação e qualidade do atendimento.
 * Pré-condição: Possuir um cadastro, serviço concluído.
 
 
-## Avaliar Contratador 
-* Após um trabalho ser concluído, o prestador do serviço avalia o empregador de acordo com a sua satisfação.
+## Avaliar Cliente 
+* Após um trabalho ser concluído, o prestador do serviço avalia o cliente de acordo com a sua satisfação.
 * Pré-condição: Possuir um cadastro, serviço concluído.
 
 
 ## Pagamento  
-* Após um serviço concluído, o empregador deverá pagar o empregado pelo serviço prestado.
+* Após um serviço concluído, o cliente deverá pagar o prestador de serviço pelo serviço prestado.
 * Pré-condição: Possuir um cadastro, forma de pagamento válida, serviço concluído.
 
 
