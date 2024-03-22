@@ -10,6 +10,7 @@
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20Cart%C3%A3o%20(1).png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix.png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix%20(1).png)
+
 ### Rodrigo Simões Ruy RA 24.122.092-0  
 
 ## Denúncia  
@@ -29,5 +30,7 @@
 <img src = "https://github.com/daikisuga/BICO/blob/main/Filtragem.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/Result_Filtragem.png" width = 50%>
 
-
+## Alan Daiki Suga RA: 24.122.051-6
+## Login
+<img src = "https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/login.png" width = 50%>
 
