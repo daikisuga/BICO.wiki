@@ -36,6 +36,7 @@
 <img src = "https://github.com/daikisuga/BICO/blob/main/Denuncia.png" width = 50%>
 
 ## Filtragem de Serviços  
+<img src = "https://github.com/daikisuga/BICO/blob/main/Principal.png" width = 50%>
 
 <img src = "https://github.com/daikisuga/BICO/blob/main/Bicos.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/Filtragem.png" width = 50%>
