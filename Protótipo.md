@@ -14,6 +14,9 @@
 ### Murilo Darce Borges Silva RA 24.122.031-8
 ## Avaliar
 <img src = "https://github.com/daikisuga/BICO/blob/main/Avaliacoes.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarPS.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarC.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarF.png" width = 50%>
 
 ### Rodrigo Simões Ruy RA 24.122.092-0  
 
