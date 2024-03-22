@@ -11,6 +11,10 @@
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix.png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix%20(1).png)
 
+### Murilo Darce Borges Silva RA 24.122.031-8
+## Avaliar
+<img src = "https://github.com/daikisuga/BICO/blob/main/Avaliacoes.png" width = 50%>
+
 ### Rodrigo Simões Ruy RA 24.122.092-0  
 
 ## Denúncia  
