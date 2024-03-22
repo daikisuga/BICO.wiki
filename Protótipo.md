@@ -4,10 +4,20 @@
 <img src = "https://github.com/daikisuga/BICO/blob/main/Principal.png" width = 50%>
 
 
-## Listar Serviço
+## Listar BICO
 ![AnuncioP1](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Anunciar%20Bico.png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Anunciar%20descri%C3%A7%C3%A3o%20e%20Pagamento.png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Bico%20Cadastrado.png)
+
+## Avaliar Prestador de serviço
+<img src = "https://github.com/daikisuga/BICO/blob/main/Avaliacoes.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarPS.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarF.png" width = 50%>
+
+## Avaliar Cliente
+<img src = "https://github.com/daikisuga/BICO/blob/main/Avaliacoes.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarC.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarF.png" width = 50%>
 
 ## Pagamento
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento.png)
@@ -16,16 +26,6 @@
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20Cart%C3%A3o%20(1).png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix.png)
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix%20(1).png)
-
-## Avaliar Cliente
-<img src = "https://github.com/daikisuga/BICO/blob/main/Avaliacoes.png" width = 50%>
-<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarC.png" width = 50%>
-<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarF.png" width = 50%>
-
-## Avaliar Prestador de serviço
-<img src = "https://github.com/daikisuga/BICO/blob/main/Avaliacoes.png" width = 50%>
-<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarPS.png" width = 50%>
-<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarF.png" width = 50%>
 
 ## Denúncia  
 
@@ -40,6 +40,7 @@
 <img src = "https://github.com/daikisuga/BICO/blob/main/Bicos.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/Filtragem.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/Result_Filtragem.png" width = 50%>
+
 
 
 ## Alan Daiki Suga RA: 24.122.051-6
