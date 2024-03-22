@@ -35,5 +35,6 @@
 
 ## Filtragem de serviços
 * Definir o raio de distância máxima para buscar bico.
+* Definir qual o tipo de bico procurado.
 * Pré-condição: Possuir um cadastro.
 
