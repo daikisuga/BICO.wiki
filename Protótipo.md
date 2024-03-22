@@ -43,7 +43,7 @@
 
 ## Alan Daiki Suga RA: 24.122.051-6
 ## Login / Cadastro
-<img src = "" width = 50%>
-<img src = "https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Login.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Cadastro.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/login.png" width = 50%>
 
 
