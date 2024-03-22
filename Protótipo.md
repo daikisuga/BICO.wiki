@@ -12,16 +12,6 @@
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix%20(1).png)
 ### Rodrigo Simões Ruy RA 24.122.092-0  
 
-## Cadastro
-<img src= "https://github.com/daikisuga/BICO/blob/main/Inicial.png" width = 50%>
-<img src= "https://github.com/daikisuga/BICO/blob/main/Principal.png" width = 50%>
-
-## Login  
-
-<img src= "https://github.com/daikisuga/BICO/blob/main/Inicial.png" width = 50%>
-<img src= "https://github.com/daikisuga/BICO/blob/main/Principal.png" width = 50%>
-
-
 ## Denúncia  
 
 <img src= "https://github.com/daikisuga/BICO/blob/main/Principal.png" width = 50%>
