@@ -7,7 +7,7 @@
 
 
 ## Listar Bico  
-### ![Listar Bico](https://github.com/daikisuga/BICO/blob/main/ListaBico.png)
+### ![Listar Bico](https://github.com/daikisuga/BICO/blob/main/ListarBico2.png)
 
 
 ## Avaliar Prestador de serviço  
@@ -19,7 +19,7 @@
 
 
 ## Pagamento  
-### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/Arquivos/BICO.jpg) 
+### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/Pagamento2.png) 
 
 
 ## Denúncia   
