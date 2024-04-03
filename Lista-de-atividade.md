@@ -52,7 +52,7 @@ Avaliar cliente:
 Pagamento:
 + Receber fundos pela conta do Bico
 
-# Serviços
+# Bico
 
 Cadastro:  
 + Cadastrar informações
