@@ -1,4 +1,4 @@
-## Requisitos Funcionais:      
+## Requisitos Funcionais      
 **RF01** – O sistema deve permitir que o usuário se cadastre no app inserindo um E-mail e uma senha.     
 **RF02** – O sistema deve permitir que o usuário entre no app inserindo um E-mail e uma senha pré-registrados no sistema.         
 **RF03** – O sistema deve permitir que o usuário entre no app através de sua conta do Google.       
