@@ -7,11 +7,7 @@
 **RF06** – O sistema deve permitir que o usuário busque por serviços na aba "Bicos".           
 **RF07** – O sistema deve permitir que o usuário filtre os serviços  por distancia máxima e tipos de "Bico".      
 **RF08** – O sistema deve permitir que o usuário aceite um serviços  (?)      
-**RF09** – O sistema deve permitir que o usuário avalie tanto os prestadores de serviços e quanto os requisitantes de tal serviços.       
+**RF09** – O sistema deve ter uma área para a avaliação tanto dos prestadores de serviços e quanto dos requisitantes dos serviços.       
 **RF10** – O sistema deve permitir que o usuário vejam o histórico dos serviços requisitados.         
-**RF11** – O sistema deve permitir que o usuários utilizem o chat para a comunicação entre o prestador de serviço e o requisitante do serviço.
-
-     
-
-
-
+**RF11** – O sistema deve ter um chat para a comunicação entre o prestador de serviço e o requisitante do serviço.                       
+**RF12** – O sistema deve ter uma pagina para reportar abusos e más práticas, isso fale tanto para os prestadores de serviço, quanto para os requisitantes.
