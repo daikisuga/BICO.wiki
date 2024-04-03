@@ -1,4 +1,4 @@
-# Cliente
+# Requisitante de serviço
 
 Cadastro:
 + Inserir informações
@@ -52,7 +52,7 @@ Avaliar cliente:
 Pagamento:
 + Receber fundos pela conta do Bico
 
-# Bico
+# Serviços
 
 Cadastro:  
 + Cadastrar informações
