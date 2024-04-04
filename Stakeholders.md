@@ -1,1 +1,2 @@
-Prestadores de Serviço: O sistema traz a ele mais facilidade para encontrar serviços e para o recebimento de pagamento. Ele também está sujeito a avaliações.
+- Prestadores de Serviço: O sistema traz a ele mais facilidade para encontrar serviços e para o recebimento de pagamento. Ele também está sujeito a avaliações.  
+- Clientes: O sistema permite que ele encontre prestadores de serviços que realizam serviços de seu interesse e necessidade em uma região próxima a sua, com boas avaliações e diversos preços. Ele esta sujeito a avaliações.
