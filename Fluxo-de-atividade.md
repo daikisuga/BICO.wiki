@@ -11,11 +11,8 @@
 ### ![Listar Bico](https://github.com/daikisuga/BICO/blob/main/ListarBico2.png)
 
 
-## Avaliar Prestador de serviço  
+## Avaliar
 ### ![Avaliar Trabalhador](https://github.com/daikisuga/BICO/blob/main/AvaliacaoPrestador.png)
-
-
-## Avaliar Cliente 
 ### ![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/AvaliacaoCliente.png) 
 
 
@@ -23,11 +20,8 @@
 ### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/Pagamento2.png) 
 
 
-## Denúncia Cliente   
+## Denúncia  
 ### ![Imagem Denuncia](https://github.com/daikisuga/BICO/blob/main/Arquivos/BicoDenunciaCliente.png)
-
-
-## Denúncia Trabalhador
 ### ![Imagem Denuncia Trabalhador](https://github.com/daikisuga/BICO/blob/main/Arquivos/BicoDenunciaTrabalhador.png) 
 
 
