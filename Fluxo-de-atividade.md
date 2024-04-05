@@ -11,11 +11,11 @@
 
 
 ## Avaliar Prestador de serviço  
-### ![Avaliar Trabalhador](https://github.com/daikisuga/BICO/blob/main/AvaliarPS2.png)
+### ![Avaliar Trabalhador](https://github.com/daikisuga/BICO/blob/main/AvaliacaoPrestador.png)
 
 
 ## Avaliar Cliente 
-### ![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/AvaliaC2.png) 
+### ![Avaliar Contratante](https://github.com/daikisuga/BICO/blob/main/AvaliacaoCliente.png) 
 
 
 ## Pagamento  
