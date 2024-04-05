@@ -26,4 +26,4 @@
 
 
 ## Filtragem de serviços
-### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/Filtro2.png)
+### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/FiltroBico.png)
