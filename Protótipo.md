@@ -17,6 +17,8 @@
 <img src = "https://github.com/daikisuga/BICO/blob/main/Avaliacoes.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarC.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarF.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliacoesP.png" width = 50%>
+
 
 ## Pagamento
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento.png)
