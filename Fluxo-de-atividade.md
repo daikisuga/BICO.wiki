@@ -1,6 +1,6 @@
 ## Cadastro
 ### ![Imagem Cadastro Trabalhador](https://github.com/daikisuga/BICO/blob/main/Arquivos/CadBicoTrabalhador.png)
-### ![Imagem Cadastro Cliente](https://github.com/daikisuga/BICO/blob/main/Arquivos/CadBico%20(1).jpg)
+### ![Imagem Cadastro Cliente](https://github.com/daikisuga/BICO/blob/main/Arquivos/CadBicoCliente.png)
 
 ## Login
 ### ![Imagem Login Trabalhador](https://github.com/daikisuga/BICO/blob/main/Arquivos/LogBicoTrabalhador.png)
