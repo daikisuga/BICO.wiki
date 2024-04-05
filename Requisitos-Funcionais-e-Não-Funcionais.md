@@ -2,7 +2,7 @@
 **RF01** – O sistema deve permitir que o usuário se cadastre no app inserindo um E-mail e uma senha.     
 **RF02** – O sistema deve permitir que o usuário entre no app inserindo um E-mail e uma senha pré-registrados no sistema.         
 **RF03** – O sistema deve permitir que o usuário entre no app através de sua conta do Google.       
-**RF04** – O sistema deve permitir que o usuário visualize serviços que possam o interessar no menu principal.      
+**RF04** – O sistema deve permitir que o usuário visualize serviços baseados em seu histórico no menu principal.      
 **RF05** – O sistema deve permitir que o usuário anuncie um serviços  colocando nele os detalhes do trabalho, a região em que esse trabalho será realizado e o pagamento proposto.                
 **RF06** – O sistema deve permitir que o usuário busque por serviços na aba "Bicos".           
 **RF07** – O sistema deve permitir que o usuário filtre os serviços  por distancia máxima e tipos de serviços.      
