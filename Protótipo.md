@@ -28,17 +28,12 @@
 ![](https://github.com/daikisuga/BICO/blob/main/Prot%C3%B3tipos/Pagamento%20pix%20(1).png)
 
 ## Denúncia  
-<img src = "https://github.com/daikisuga/BICO/blob/main/Principal.png" width = 50%>
-<img src = "https://github.com/daikisuga/BICO/blob/main/Bicos.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/Historico.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/ExemploBico.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/PerfilDenuncia.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/Denuncia.png" width = 50%>
 
 ## Filtragem de Serviços  
-<img src = "https://github.com/daikisuga/BICO/blob/main/Principal.png" width = 50%>
-
-<img src = "https://github.com/daikisuga/BICO/blob/main/Bicos.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/Filtragem.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/Result_Filtragem.png" width = 50%>
 
