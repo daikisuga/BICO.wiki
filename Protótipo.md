@@ -12,12 +12,14 @@
 <img src = "https://github.com/daikisuga/BICO/blob/main/Avaliacoes.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarPS.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarF.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliacoesP.png" width = 50%>
+
 
 ## Avaliar Cliente
 <img src = "https://github.com/daikisuga/BICO/blob/main/Avaliacoes.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarC.png" width = 50%>
 <img src = "https://github.com/daikisuga/BICO/blob/main/AvaliarF.png" width = 50%>
-<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliacoesP.png" width = 50%>
+<img src = "https://github.com/daikisuga/BICO/blob/main/AvaliacoesC.png" width = 50%>
 
 
 ## Pagamento
