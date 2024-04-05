@@ -23,7 +23,7 @@
 
 
 ## Denúncia Cliente   
-### ![Imagem Denuncia](https://github.com/daikisuga/BICO/blob/main/Denuncia2.png)
+### ![Imagem Denuncia](https://github.com/daikisuga/BICO/blob/main/Arquivos/BicoDenunciaTrabalhador.png)
 
 
 ## Denúncia Trabalhador
