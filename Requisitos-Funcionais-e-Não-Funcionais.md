@@ -16,3 +16,7 @@
 ***
 
 ## Requisitos Não Funcionais 
+Restrições técnicas
+**RNF01** - O aplicativo deve ser feito com Javascript  
+**RNF02** - O banco de dados deve ser em SQL
+**RNF03** - O aplicativo deve ser compatível com iOS e Android
