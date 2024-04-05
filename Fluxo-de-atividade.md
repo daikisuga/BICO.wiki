@@ -22,8 +22,13 @@
 ### ![Imagem Pagamento](https://github.com/daikisuga/BICO/blob/main/Pagamento2.png) 
 
 
-## Denúncia   
+## Denúncia Cliente   
 ### ![Imagem Denuncia](https://github.com/daikisuga/BICO/blob/main/Denuncia2.png)
+
+
+## Denúncia Trabalhador
+### ![Imagem Denuncia Trabalhador](https://github.com/daikisuga/BICO/blob/main/Arquivos/BicoDenunciaTrabalhador.png) 
+
 
 ## Filtragem de serviços
 ### ![Imagem Filtro](https://github.com/daikisuga/BICO/blob/main/Filtro2.png)
