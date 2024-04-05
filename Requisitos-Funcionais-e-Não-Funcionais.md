@@ -12,6 +12,7 @@
 **RF11** – O sistema deve ter um chat para a comunicação entre o prestador de serviço e o requisitante do serviço.                       
 **RF12** – O sistema deve ter uma página para reportar abusos e más práticas, isso vale tanto para os prestadores de serviço, quanto para os requisitantes.                                                             
 **RF13** – O sistema deve permitir que o cliente realize pagamentos pelo aplicativo com cartão de crédito ou transferência de tipo PIX.
+**RF14** - O usuário pode enviar vídeos ou fotos na aba de denúncia para melhor verificação da denúncia.
 
 ***
 
