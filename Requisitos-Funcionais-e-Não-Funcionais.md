@@ -7,7 +7,7 @@
 **RF06** – O sistema deve permitir que o prestador de serviço busque por serviços na aba "Bicos".           
 **RF07** – O sistema deve permitir que o prestador de serviço filtre os serviços por distancia máxima e tipos de serviços.      
 **RF08** – O sistema deve permitir que o prestador de serviço aceite um serviço  
-**RF9** – O sistema deve ter uma área para a avaliação tanto dos prestadores de serviços e quanto dos clientes.       
+**RF9** – O sistema deve ter uma área para a avaliação tanto dos prestadores de serviços quanto dos clientes.       
 **RF10** – O sistema deve permitir que o prestador de serviço veja o histórico dos serviços aceitos.        
 **RF11** – O sistema deve permitir que o cliente veja o histórico de serviços listados.                      
 **RF12** – O sistema deve ter um chat para a comunicação entre o prestador de serviço e o cliente. 
