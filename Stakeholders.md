@@ -1,4 +1,4 @@
 - Prestadores de Serviço: O sistema traz a ele mais facilidade e segurança para encontrar serviços e para o recebimento de pagamento.   
 - Clientes: O sistema permite que ele encontre prestadores de serviços que realizam serviços de seu interesse e necessidade de forma segura.
 - Equipe de Desenvolvimento: O sistema possui uma documentação que permite a novos desenvolvedores entenderem o software, facilitando modificações e permitindo um melhor trabalho em equipe.
-- Equipe de Suporte: O sistema permite que qualquer usuário entre em contato com a equipe para tirar alguma dúvida. São também responsáveis por responder à denúncias.
+- Equipe de Suporte: O sistema permite que um cliente ou prestador de serviço entre em contato com a equipe para tirar alguma dúvida. São também responsáveis por responder à denúncias.
