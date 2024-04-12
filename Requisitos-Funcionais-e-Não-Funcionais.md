@@ -18,11 +18,11 @@
 ***
 
 ## Requisitos Não Funcionais 
-#Restrições técnicas  
+### Restrições técnicas  
 **RNF01** - O aplicativo deve ser feito com Javascript  
 **RNF02** - O banco de dados deve ser em SQL  
 **RNF03** - O aplicativo deve ser compatível com iOS e Android  
-#Restrições Qualitativas
+### Restrições Qualitativas
 **RNF04** - O aplicativo deve ter um tempo de resposta máxima de 1 segundo em todos os menus
 **RNF05** - O aplicativo organiza os serviços em relação a proximidade do prestador de serviços.
 **RNF06** - O aplicativo deve notificar o cliente e prestador de serviço quando há uma nova mensagem no chat
