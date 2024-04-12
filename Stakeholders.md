@@ -1,2 +1,4 @@
 - Prestadores de Serviço: O sistema traz a ele mais facilidade para encontrar serviços e para o recebimento de pagamento. Ele também está sujeito a avaliações.  
 - Clientes: O sistema permite que ele encontre prestadores de serviços que realizam serviços de seu interesse e necessidade em uma região próxima a sua, com boas avaliações e diversos preços. Ele esta sujeito a avaliações.
+- Desenvolvedores: O sistema possui uma documentação que permite a novos desenvolvedores entenderem o software e permitindo um melhor trabalho em equipe
+- Equipe de Suporte: O sistema permite que qualquer usuário entre em contato com a equipe para tirar dúvida em relação ao uso do aplicativo
