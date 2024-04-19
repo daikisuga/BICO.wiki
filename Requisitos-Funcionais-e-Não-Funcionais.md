@@ -11,8 +11,8 @@
 **RF10** – O sistema deve permitir que o prestador de serviço veja o histórico dos serviços aceitos.        
 **RF11** – O sistema deve permitir que o cliente veja o histórico de serviços listados.                      
 **RF12** – O sistema deve ter um chat para a comunicação entre o prestador de serviço e o cliente.   
-**RF14** – O sistema deve ter uma página de denúncia, onde se pode enviar uma descrição, vídeos ou fotos para melhor verificação da denúncia.   
-**RF15** - O sistema deve permitir que o cliente realize pagamentos pelo aplicativo com cartão de crédito ou transferência de tipo PIX.  
+**RF13** – O sistema deve ter uma página de denúncia, onde se pode enviar uma descrição, vídeos ou fotos para melhor verificação da denúncia.   
+**RF14** - O sistema deve permitir que o cliente realize pagamentos pelo aplicativo com cartão de crédito ou transferência de tipo PIX.  
 
 
 ***
@@ -24,6 +24,6 @@
 **RNF03** - O aplicativo deve ser compatível com iOS e Android  
 ### Restrições Qualitativas
 **RNF04** - O aplicativo deve ter um tempo de resposta máxima de 1 segundo em todos os menus.  
-**RNF05** - O aplicativo organiza os serviços em relação a proximidade do prestador de serviços.  
-**RNF06** - O aplicativo deve notificar o cliente e prestador de serviço quando há uma nova mensagem no chat.    
-**RNF07** - O aplicativo possui modo de tema claro e escuro
+**RNF05** - o aplicativo deve estar disponível 24/7.  
+**RNF06** - o aplicativo deve proteger todos os dados dos usuários por meio de criptografia.    
+**RNF07** - O aplicativo possui background com o tema claro e com o tema escuro.
