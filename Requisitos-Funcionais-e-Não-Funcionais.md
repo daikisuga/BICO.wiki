@@ -10,9 +10,9 @@
 **RF9** – O sistema deve ter uma área para a avaliação tanto dos prestadores de serviços quanto dos clientes.       
 **RF10** – O sistema deve permitir que o prestador de serviço veja o histórico dos serviços aceitos.        
 **RF11** – O sistema deve permitir que o cliente veja o histórico de serviços listados.                      
-**RF12** – O sistema deve ter um chat para a comunicação entre o prestador de serviço e o cliente. 
-**RF14** – O sistema deve ter uma página de denúncia, onde se pode enviar uma descrição, vídeos ou fotos para melhor verificação da denúncia. 
-**RF15** - O sistema deve permitir que o cliente realize pagamentos pelo aplicativo com cartão de crédito ou transferência de tipo PIX.
+**RF12** – O sistema deve ter um chat para a comunicação entre o prestador de serviço e o cliente.   
+**RF14** – O sistema deve ter uma página de denúncia, onde se pode enviar uma descrição, vídeos ou fotos para melhor verificação da denúncia.   
+**RF15** - O sistema deve permitir que o cliente realize pagamentos pelo aplicativo com cartão de crédito ou transferência de tipo PIX.  
 
 
 ***
