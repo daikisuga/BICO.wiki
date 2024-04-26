@@ -25,8 +25,8 @@
 | Atores| Prestadores de serviço e cliente |
 | Pré-Condição| possuir um e-mail |
 | Pós-Condição| Confirmar a realização de um cadastro, inserir informações no banco de dados |
-| Fluxo Principal|  1. Selecionar a opção "criar cadastro"   
-2. Inserir informações pessoais como e-mail, número de celular, endereço, criar uma senha e confirmar a senha inserida   
+| Fluxo Principal|  1. Selecionar a opção "criar cadastro"   |
+2. Inserir informações pessoais como e-mail, número de celular, endereço, criar uma senha e confirmar a senha inserida   |
 3. Confirmar a abertura de conta no e-mail |
 | Fluxo Alternativo| 1) Selecionar a opção "criar cadastro"
 2) Selecionar a opção "Continuar com conta Google"
