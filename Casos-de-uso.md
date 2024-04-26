@@ -77,18 +77,6 @@
 | Fluxo Alternativo|  |
 | Fluxo de Exceção|  |  
 
-## UC-05
-| Categoria | Descrição |
-| --- | --- |
-| Identificação |  |
-| Função|  |
-| Atores|  |
-| Pré-Condição|  |
-| Pós-Condição|  |
-| Fluxo Principal|  |
-| Fluxo Alternativo|  |
-| Fluxo de Exceção|  |  
-
 ## UC-06
 | Categoria | Descrição |
 | --- | --- |
@@ -136,3 +124,4 @@
 | Fluxo Principal|  |
 | Fluxo Alternativo|  |
 | Fluxo de Exceção|  |  
+
