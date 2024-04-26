@@ -17,3 +17,122 @@
 | RF15   | uc-09    |  
 
 # Especificações
+## UC-01
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |  
+
+## UC-02
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |  
+
+## UC-03
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |    
+
+## UC-04
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |  
+
+## UC-05
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |  
+
+## UC-05
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |  
+
+## UC-06
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |  
+
+## UC-07
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |  
+
+## UC-08
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |  
+
+## UC-09
+| Categoria | Descrição |
+| --- | --- |
+| Identificação |  |
+| Função|  |
+| Atores|  |
+| Pré-Condição|  |
+| Pós-Condição|  |
+| Fluxo Principal|  |
+| Fluxo Alternativo|  |
+| Fluxo de Exceção|  |  
