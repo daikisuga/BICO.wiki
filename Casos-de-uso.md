@@ -49,7 +49,7 @@
 | Atores| Cliente |
 | Pré-Condição| Estar Logado |
 | Pós-Condição| Estar Logado |
-| Fluxo Principal| 1- O cliente seleciona Anunciar no menu principal <br>2- O cliente insere os dados relacionados ao serviço que esta solicitando <br>3- O cliente aperta Cadastrar<br> 4- O sistema mostra uma mensagem de sucesso e manda um e-mail para o cliente, detalhando o serviço listado |
+| Fluxo Principal| 1- O cliente seleciona Anunciar no menu principal <br>2- O sistema mostra um menu para o cliente adicionar os dados da solicitação<br> 3- O cliente insere os dados relacionados ao serviço que esta solicitando <br>4- O cliente aperta Cadastrar<br> 5- O sistema mostra uma mensagem de sucesso e manda um e-mail para o cliente, detalhando o serviço listado |
 | Fluxo Alternativo|  |
 | Fluxo de Exceção| 1- O cliente selecionar Anunciar no menu principal <br>2- O cliente insere informações com caracteres não reconhecidos<br>3- O sistema mostra uma mensagem de erro|    
 
