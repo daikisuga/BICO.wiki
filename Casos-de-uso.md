@@ -32,14 +32,14 @@
 ## UC-02
 | Categoria | Descrição |
 | --- | --- |
-| Identificação |  |
-| Função|  |
-| Atores|  |
-| Pré-Condição|  |
-| Pós-Condição|  |
-| Fluxo Principal|  |
-| Fluxo Alternativo|  |
-| Fluxo de Exceção|  |  
+| Identificação | Fazer login no sistema |
+| Função| Inserir os dados para acessar a conta e as funcionalidades do software |
+| Atores| Cliente e prestadores de serviço |
+| Pré-Condição| ter as informações cadastrados no banco de dados |
+| Pós-Condição| Confirmar os dados e abrir a página principal do BICO |
+| Fluxo Principal| Selecionar o botão Login e inserir o e-mail e a senha correta vinculada à conta |
+| Fluxo Alternativo| Selecionar Continuar com conta Google, Inserir conta Google cadastrado no banco de dados |
+| Fluxo de Exceção| Mostrar "informações inválidas" caso erre a senha ou um e-mail sem cadastro |  
 
 ## UC-03
 | Categoria | Descrição |
