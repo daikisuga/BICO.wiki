@@ -57,10 +57,10 @@
 | Categoria | Descrição |
 | --- | --- |
 | Identificação | Aceitar um serviço |
-| Função|  |
-| Atores|  |
-| Pré-Condição|  |
-| Pós-Condição|  |
+| Função| Confirmar a aceitação de um serviço |
+| Atores| Cliente e prestadores de serviço |
+| Pré-Condição| Estar logado |
+| Pós-Condição| Notificação para o cliente e prestador de serviço sobre a aceitação do serviço |
 | Fluxo Principal|  |
 | Fluxo Alternativo|  |
 | Fluxo de Exceção|  |  
