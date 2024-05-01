@@ -69,13 +69,13 @@
 | Categoria | Descrição |
 | --- | --- |
 | Identificação | Avaliar |
-| Função|  |
-| Atores|  |
-| Pré-Condição|  |
-| Pós-Condição|  |
-| Fluxo Principal|  |
-| Fluxo Alternativo|  |
-| Fluxo de Exceção|  |  
+| Função| Avaliar Perfis de Prestador de Serviços e Cliente |
+| Atores| Prestador de Serviços, Cliente |
+| Pré-Condição| Estar Logado, Ter o outro perfil em seu histórico |
+| Pós-Condição| Nota do avaliado é atualizada |
+| Fluxo Principal| 1- O Cliente e Prestador são pedidos para avaliar um ao outro no final do BICO|
+| Fluxo Alternativo| 1- Cliente ou Prestador seleciona Bicos no menu principal<br>2- Cliente ou Prestador seleciona Histórico<br>3- O sistema mostra todos os BICOs onde o Cliente ou o Prestador fizeram parte<br>4- O Cliente ou Prestador seleciona o BICO onde o perfil que quer avaliar está<br>5- O sistema mostra mais detalhes sobre o BICO selecionado<br>6-O Cliente ou Prestador seleciona o perfil a ser avaliado<br>7- O sistema mostra mais detalhes sobre o perfil selecionado<br>8- O Cliente ou Prestador seleciona a opção avaliar<br>9- O sistema mostra a página de avaliação<br>10- O Cliente ou Prestador insere uma nota e comentário opcional|
+| Fluxo de Exceção| 1- A nota dada é 0 estrelas|  
 
 ## UC-06
 | Categoria | Descrição |
