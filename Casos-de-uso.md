@@ -61,9 +61,9 @@
 | Atores| Cliente e prestadores de serviço |
 | Pré-Condição| Estar logado |
 | Pós-Condição| Notificação para o cliente e prestador de serviço sobre a aceitação do serviço |
-| Fluxo Principal|  |
+| Fluxo Principal| 1 - Entrar no aplicativo <br> 2 - Realizar Login ou cadastro <br> 3 - Ir para a página principal <br> 4 - Escolher algum tipo de serviço <br> 5 - Observar descrição do serviço <br> 6 - Aceitar o serviço |
 | Fluxo Alternativo|  |
-| Fluxo de Exceção|  |  
+| Fluxo de Exceção| 1 - Entrar no aplicativo <br> 2 - Realizar Login ou cadastro <br> 3 - Ir para a página principal <br> 4 - Escolher algum tipo de serviço <br> 5 - Observar descrição do serviço <br> 6 - Aceitar o serviço <br> 6 - Serviço acaba de ser aceito por outra pessoa e impossibilitando o usuário de aceitar o serviço. |   
 
 ## UC-05
 | Categoria | Descrição |
