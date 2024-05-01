@@ -6,7 +6,9 @@
 Somos uma Empresa dedicada a proporcionar as pessoas um local para postar seus serviços para potencias cliente, também ajudamos esses clientes a obterem estes serviços com pessoas que se encontram próximas a sua localização.  
 
 ## Equipe
-Alan Daiki Suga - 24.122.051-6  
-Jéssica Martins de Jesus - 22.124.096-3  
-Murilo Darce Borges Silva - 24.122.031-8  
-Rodrigo Simões Ruy - 24.122.092-0  
+| Nome | RA |
+| ------- | ------- |
+| Alan Daiki Suga | 24.122.051-6 |
+| Jéssica Martins de Jesus | 22.124.096-3 |
+| Murilo Darce Borges Silva | 24.122.031-8 |
+| Rodrigo Simões Ruy | 24.122.092-0 |
