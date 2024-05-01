@@ -56,7 +56,7 @@
 ## UC-04
 | Categoria | Descrição |
 | --- | --- |
-| Identificação |  |
+| Identificação | Aceitar um serviço |
 | Função|  |
 | Atores|  |
 | Pré-Condição|  |
@@ -68,7 +68,7 @@
 ## UC-05
 | Categoria | Descrição |
 | --- | --- |
-| Identificação |  |
+| Identificação | Avaliar |
 | Função|  |
 | Atores|  |
 | Pré-Condição|  |
@@ -80,7 +80,7 @@
 ## UC-06
 | Categoria | Descrição |
 | --- | --- |
-| Identificação |  |
+| Identificação | Visualizar serviços |
 | Função|  |
 | Atores|  |
 | Pré-Condição|  |
@@ -92,7 +92,7 @@
 ## UC-07
 | Categoria | Descrição |
 | --- | --- |
-| Identificação |  |
+| Identificação | Realizar denúncias |
 | Função|  |
 | Atores|  |
 | Pré-Condição|  |
@@ -104,7 +104,7 @@
 ## UC-08
 | Categoria | Descrição |
 | --- | --- |
-| Identificação |  |
+| Identificação | Visualizar histórico |
 | Função|  |
 | Atores|  |
 | Pré-Condição|  |
@@ -116,7 +116,7 @@
 ## UC-09
 | Categoria | Descrição |
 | --- | --- |
-| Identificação |  |
+| Identificação | Realizar pagamento |
 | Função|  |
 | Atores|  |
 | Pré-Condição|  |
