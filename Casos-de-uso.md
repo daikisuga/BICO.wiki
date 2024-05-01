@@ -81,37 +81,37 @@
 | Categoria | Descrição |
 | --- | --- |
 | Identificação | Visualizar serviços |
-| Função|  |
-| Atores|  |
-| Pré-Condição|  |
-| Pós-Condição|  |
-| Fluxo Principal|  |
+| Função| Observar diversos serviços e os seus principais detalhes |
+| Atores| Cliente e Prestador de serviços |
+| Pré-Condição| Estar Logado |
+| Pós-Condição| Aceitar um serviço |
+| Fluxo Principal| 1 - Realizar o cadastro/login <br> 2 - Selecionar um serviço <br> 3 - Observar os detalhes do serviço escolhido |
 | Fluxo Alternativo|  |
-| Fluxo de Exceção|  |  
+| Fluxo de Exceção| 1 - Selecionar um trabalho que já foi escolhido |  
 
 ## UC-07
 | Categoria | Descrição |
 | --- | --- |
 | Identificação | Realizar denúncias |
-| Função|  |
-| Atores|  |
-| Pré-Condição|  |
-| Pós-Condição|  |
-| Fluxo Principal|  |
-| Fluxo Alternativo|  |
-| Fluxo de Exceção|  |  
+| Função| Denunciar usuários que não estão seguindo as regras do aplicativo |
+| Atores| Cliente e Prestador de serviço |
+| Pré-Condição| Estar logado |
+| Pós-Condição| Enviar formulário de denúncia |
+| Fluxo Principal| 1 - Acessar um serviço realizado pelo histórico <br> 2 - acessar o perfil do cliente/prestador de serviço <br> 3 - Realizar a denúncia |
+| Fluxo Alternativo| 1 - Entrar no perfil do cliente/prestador de serviço <br> 2 - Selecionar a opção de denúncia <br> 3 - Preencher as informações necessárias <br> 4 - Enviar a denúncia |
+| Fluxo de Exceção| 1 - Denunciar um usuário banido |  
 
 ## UC-08
 | Categoria | Descrição |
 | --- | --- |
 | Identificação | Visualizar histórico |
-| Função|  |
-| Atores|  |
-| Pré-Condição|  |
-| Pós-Condição|  |
-| Fluxo Principal|  |
+| Função| Visualizar os serviços realizados |
+| Atores| Cliente e Prestador de serviço |
+| Pré-Condição| Estar logado |
+| Pós-Condição| Visualizar e acessar os detalhes já realizados |
+| Fluxo Principal| 1 - Realizar login <br> 2 - Acessar o perfil <br> 3 - Acessar o histórico |
 | Fluxo Alternativo|  |
-| Fluxo de Exceção|  |  
+| Fluxo de Exceção| Acessar o histórico sem ter realizado nenhum serviço |  
 
 ## UC-09
 | Categoria | Descrição |
