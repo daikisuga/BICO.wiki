@@ -61,9 +61,9 @@
 | Atores| Cliente e prestadores de serviço |
 | Pré-Condição| Estar logado |
 | Pós-Condição| Notificação para o cliente e prestador de serviço sobre a aceitação do serviço |
-| Fluxo Principal| 1 - Entrar no aplicativo <br> 2 - Realizar Login ou cadastro <br> 3 - Ir para a página principal <br> 4 - Escolher algum tipo de serviço <br> 5 - Observar descrição do serviço <br> 6 - Aceitar o serviço |
-| Fluxo Alternativo|  |
-| Fluxo de Exceção| 1 - Entrar no aplicativo <br> 2 - Realizar Login ou cadastro <br> 3 - Ir para a página principal <br> 4 - Escolher algum tipo de serviço <br> 5 - Observar descrição do serviço <br> 6 - Aceitar o serviço <br> 6 - Serviço acaba de ser aceito por outra pessoa e impossibilitando o usuário de aceitar o serviço. |   
+| Fluxo Principal| 1 - O prestador de serviço visualiza algum tipo de serviço postado por um cliente <br> 2 - O sistema retorna as informações do serviço <br> 3 - O prestador de serviço observa descrição do serviço <br> 4 - O prestador de serviço aceita o serviço |
+| Fluxo Alternativo| 1 - O prestador de serviço seleciona a opção bicos <br> 2 - O prestador de serviço seleciona a filtragem de bicos <br> 3 - O prestador de serviço preenche um formulário com os dados procurados <br> 4 - O sistema retorna as informações de serviços que correspondem as informações procuradas <br> 5 - O prestador de serviço seleciona um dos serviços disponíveis <br> 6 - O sistema retorna os dados do serviço selecionado pelo prestador de serviço <br> 7 - O prestador de serviço aceita o serviço |
+| Fluxo de Exceção| A partir do ponto 2 do fluxo principal <br> 1 - Serviço acaba de ser aceito por outra pessoa, impossibilitando o prestador de serviço de aceitar o serviço. <br><br> A partir do ponto 6 do fluxo alternativo <br>  1 - Serviço acaba de ser aceito por outra pessoa, impossibilitando o prestador de serviço de aceitar o serviço. |   
 
 ## UC-05
 | Categoria | Descrição |
