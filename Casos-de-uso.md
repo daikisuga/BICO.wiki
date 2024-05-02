@@ -121,7 +121,7 @@
 | Atores| Cliente, Prestador de serviço e Sistema de pagamento |
 | Pré-Condição| Estar logado, Serviço concluido, logado no sistema de pagamento |
 | Pós-Condição| Recibo do pagamento |
-| Fluxo Principal|  |
-| Fluxo Alternativo|  |
-| Fluxo de Exceção|  |  
+| Fluxo Principal| 1 - Acessar o menu principal <br> 2 - Acessar um serviço <br> 3 - Após conclusão do serviço realizar o pagamento |
+| Fluxo Alternativo| 1 - Acessar o perfil de usuário <br> 2 - Acessar um serviço já realizado <br> 3 - acessar a descrição <br> 4 - Realizar o pagamento |
+| Fluxo de Exceção| Pagar um serviço não realizado ou aceito |  
 
