@@ -117,10 +117,10 @@
 | Categoria | Descrição |
 | --- | --- |
 | Identificação | Realizar pagamento |
-| Função|  |
-| Atores|  |
-| Pré-Condição|  |
-| Pós-Condição|  |
+| Função| Permitir que os clientes possam pagar pelo serviço que receberam |
+| Atores| Cliente, Prestador de serviço e Sistema de pagamento |
+| Pré-Condição| Estar logado, Serviço concluido, logado no sistema de pagamento |
+| Pós-Condição| Recibo do pagamento |
 | Fluxo Principal|  |
 | Fluxo Alternativo|  |
 | Fluxo de Exceção|  |  
