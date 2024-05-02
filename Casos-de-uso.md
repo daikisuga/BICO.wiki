@@ -82,12 +82,12 @@
 | --- | --- |
 | Identificação | Visualizar serviços |
 | Função| Observar diversos serviços e os seus principais detalhes |
-| Atores| Cliente e Prestador de serviços |
+| Atores| Prestador de serviços |
 | Pré-Condição| Estar Logado |
-| Pós-Condição| Aceitar um serviço |
-| Fluxo Principal| 1 - Realizar o cadastro/login <br> 2 - Selecionar um serviço <br> 3 - Observar os detalhes do serviço escolhido |
-| Fluxo Alternativo|  |
-| Fluxo de Exceção| 1 - Selecionar um trabalho que já foi escolhido |  
+| Pós-Condição|  |
+| Fluxo Principal| 1 - O prestador de serviço seleciona um serviço na página principal <br> 2 - O sistema retorna as informações de um serviço selecionado |
+| Fluxo Alternativo| 1 - O prestador de serviço seleciona a opção bicos <br> 2 - O prestador de serviço seleciona a filtragem de bicos <br> 3 - O prestador de serviço preenche um formulário com os dados procurados <br> 4 - O sistema retorna as informações de serviços que correspondem as informações procuradas |
+| Fluxo de Exceção| 1 - O prestador de serviço seleciona um serviço na página principal <br> 2 - Selecionar um trabalho que já foi encerrado ou excluído <br><br> 1 - O prestador de serviço seleciona a opção bicos <br> 2 - O prestador de serviço seleciona a filtragem de bicos <br> 3 - O prestador de serviço preenche um formulário com os dados procurados <br> 4 - O sistema retorna as informações de serviços que correspondem as informações procuradas <br> 5 - O sistema retorna que o serviço procurado já foi encerrado ou excluído|  
 
 ## UC-07
 | Categoria | Descrição |
