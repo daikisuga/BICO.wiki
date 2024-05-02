@@ -25,9 +25,9 @@
 | Atores| Prestadores de serviço e cliente |
 | Pré-Condição| possuir um e-mail |
 | Pós-Condição| Confirmar a realização de um cadastro, inserir informações no banco de dados |
-| Fluxo Principal|  1. Selecionar a opção "criar cadastro" <br> 2. Inserir informações pessoais como e-mail, número de celular, endereço, criar uma senha e confirmar a senha inserida  <br> 3. Confirmar a abertura de conta no e-mail |
-| Fluxo Alternativo| 1. Selecionar a opção "criar cadastro" <br> 2. Selecionar a opção "Continuar com conta Google" <br> 3. repetir o processo 3 do fluxo principal |
-| Fluxo de Exceção| 1. inserir e-mail que já está em uso <br> 2. A senha é muito fácil |  
+| Fluxo Principal|  1 - Selecionar a opção "criar cadastro" <br> 2 - Inserir informações pessoais como e-mail, número de celular, endereço, criar uma senha e confirmar a senha inserida  <br> 3 - Confirmar a abertura de conta no e-mail |
+| Fluxo Alternativo| 1 - Selecionar a opção "criar cadastro" <br> 2 - Selecionar a opção "Continuar com conta Google" <br> 3 - repetir o processo 3 do fluxo principal |
+| Fluxo de Exceção| 1 - inserir e-mail que já está em uso <br> 2 - A senha é muito fácil |  
 
 ## UC-02
 | Categoria | Descrição |
@@ -49,9 +49,9 @@
 | Atores| Cliente |
 | Pré-Condição| Estar Logado |
 | Pós-Condição| Estar Logado |
-| Fluxo Principal| 1- O cliente seleciona Anunciar no menu principal <br>2- O sistema mostra um menu para o cliente adicionar os dados da solicitação<br> 3- O cliente insere os dados relacionados ao serviço que esta solicitando <br>4- O cliente aperta Cadastrar<br> 5- O sistema mostra uma mensagem de sucesso e manda um e-mail para o cliente, detalhando o serviço listado |
+| Fluxo Principal| 1 - O cliente seleciona Anunciar no menu principal <br>2 - O sistema mostra um menu para o cliente adicionar os dados da solicitação<br> 3 - O cliente insere os dados relacionados ao serviço que esta solicitando <br>4- O cliente aperta Cadastrar<br> 5 - O sistema mostra uma mensagem de sucesso e manda um e-mail para o cliente, detalhando o serviço listado |
 | Fluxo Alternativo|  |
-| Fluxo de Exceção| 1- O cliente selecionar Anunciar no menu principal <br>2- O cliente insere informações com caracteres não reconhecidos<br>3- O sistema mostra uma mensagem de erro|    
+| Fluxo de Exceção| 1 - O cliente selecionar Anunciar no menu principal <br>2 - O cliente insere informações com caracteres não reconhecidos<br>3 - O sistema mostra uma mensagem de erro|    
 
 ## UC-04
 | Categoria | Descrição |
@@ -73,9 +73,9 @@
 | Atores| Prestador de Serviços, Cliente |
 | Pré-Condição| Estar Logado, Ter o outro perfil em seu histórico |
 | Pós-Condição| Nota do avaliado é atualizada |
-| Fluxo Principal| 1- O Cliente e Prestador são pedidos para avaliar um ao outro no final do BICO|
-| Fluxo Alternativo| 1- Cliente ou Prestador seleciona Bicos no menu principal<br>2- Cliente ou Prestador seleciona Histórico<br>3- O sistema mostra todos os BICOs onde o Cliente ou o Prestador fizeram parte<br>4- O Cliente ou Prestador seleciona o BICO onde o perfil que quer avaliar está<br>5- O sistema mostra mais detalhes sobre o BICO selecionado<br>6-O Cliente ou Prestador seleciona o perfil a ser avaliado<br>7- O sistema mostra mais detalhes sobre o perfil selecionado<br>8- O Cliente ou Prestador seleciona a opção avaliar<br>9- O sistema mostra a página de avaliação<br>10- O Cliente ou Prestador insere uma nota e comentário opcional|
-| Fluxo de Exceção| 1- A nota dada é 0 estrelas|  
+| Fluxo Principal| 1 - O Cliente e Prestador são pedidos para avaliar um ao outro no final do BICO|
+| Fluxo Alternativo| 1 - Cliente ou Prestador seleciona Bicos no menu principal<br>2 - Cliente ou Prestador seleciona Histórico<br>3 - O sistema mostra todos os BICOs onde o Cliente ou o Prestador fizeram parte<br>4 - O Cliente ou Prestador seleciona o BICO onde o perfil que quer avaliar está<br>5 - O sistema mostra mais detalhes sobre o BICO selecionado<br>6 - O Cliente ou Prestador seleciona o perfil a ser avaliado<br>7 - O sistema mostra mais detalhes sobre o perfil selecionado<br>8 - O Cliente ou Prestador seleciona a opção avaliar<br>9 - O sistema mostra a página de avaliação<br>10 - O Cliente ou Prestador insere uma nota e comentário opcional|
+| Fluxo de Exceção| 1 - A nota dada é 0 estrelas|  
 
 ## UC-06
 | Categoria | Descrição |
