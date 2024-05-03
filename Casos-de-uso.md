@@ -97,9 +97,9 @@
 | Atores| Cliente e Prestador de serviço |
 | Pré-Condição| Estar logado |
 | Pós-Condição| Enviar formulário de denúncia |
-| Fluxo Principal| 1 - Acessar um serviço realizado pelo histórico <br> 2 - acessar o perfil do cliente/prestador de serviço <br> 3 - Realizar a denúncia |
-| Fluxo Alternativo| 1 - Entrar no perfil do cliente/prestador de serviço <br> 2 - Selecionar a opção de denúncia <br> 3 - Preencher as informações necessárias <br> 4 - Enviar a denúncia |
-| Fluxo de Exceção| 1 - Denunciar um usuário banido |  
+| Fluxo Principal| 1 - O cliente/prestador de serviço acessa um serviço já finalizado pelo histórico <br> 2 - O cliente/prestador de serviço acessa o perfil do cliente/prestador de serviço que deseja denúnciar <br> 3 - O cliente/prestador de serviço preenche um formulário com as informações necessárias <br> 4 - O sistema retorna que a denúncia foi concluida |
+| Fluxo Alternativo| 1 - O cliente/prestador de serviço entra no perfil do cliente/prestador de serviço <br> 2 - O cliente/prestador de serviço seleciona a opção de denúncia <br> 3 - O cliente/prestador de serviço preencher as informações necessárias <br> 4 - O sistema retorna que a denuncia foi concluida |
+| Fluxo de Exceção| 1 - O cliente/prestador de serviço denúncia um cliente/prestador de serviço com quem nunca trabalhou |  
 
 ## UC-08
 | Categoria | Descrição |
