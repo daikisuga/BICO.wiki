@@ -109,9 +109,9 @@
 | Atores| Cliente e Prestador de serviço |
 | Pré-Condição| Estar logado |
 | Pós-Condição| Visualizar e acessar os detalhes já realizados |
-| Fluxo Principal| 1 - Realizar login <br> 2 - Acessar o perfil <br> 3 - Acessar o histórico |
+| Fluxo Principal| 1 - O cliente/prestador de serviço acessa o perfil pela página principal <br> 2 - O cliente/prestador de serviço acessa os trabalhos concluidos ou anuncios <br> 3 - O sistema retorna os trabalhos ou anúncios realizados |
 | Fluxo Alternativo|  |
-| Fluxo de Exceção| Acessar o histórico sem ter realizado nenhum serviço |  
+| Fluxo de Exceção| 1 - O cliente/prestador de serviço acessa o histórico sem ter realizado nenhum serviço |  
 
 ## UC-09
 | Categoria | Descrição |
