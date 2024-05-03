@@ -21,12 +21,12 @@
 | Categoria | Descrição |
 | --- | --- |
 | Identificação | Se cadastrar |
-| Função| Criar uma conta para o usuário para poder usar as funções do software |
-| Atores| Prestadores de serviço e cliente |
+| Função| Criar uma conta para o cliente/prestador de serviço poder usar as funções do software |
+| Atores| Cliente e Prestador de serviço |
 | Pré-Condição| possuir um e-mail |
 | Pós-Condição| Confirmar a realização de um cadastro, inserir informações no banco de dados |
-| Fluxo Principal|  1 - Selecionar a opção "criar cadastro" <br> 2 - Inserir informações pessoais como e-mail, número de celular, endereço, criar uma senha e confirmar a senha inserida  <br> 3 - Confirmar a abertura de conta no e-mail |
-| Fluxo Alternativo| 1 - Selecionar a opção "criar cadastro" <br> 2 - Selecionar a opção "Continuar com conta Google" <br> 3 - repetir o processo 3 do fluxo principal |
+| Fluxo Principal|  1 - O  cliente/prestador de serviço seleciona a opção "criar cadastro" <br> 2 - O  cliente/prestador de serviço insere as informações pessoais como e-mail, número de celular, endereço, cria uma senha e confirma a senha inserida  <br> 3 - O  cliente/prestador de serviço confirma a abertura de conta no e-mail |
+| Fluxo Alternativo| 1 - O  cliente/prestador de serviço seleciona a opção "criar cadastro" <br> 2 -O cliente/prestador de serviço seleciona a opção "Continuar com conta Google" <br> 3 - O cliente/prestador de serviço repete o processo 3 do fluxo principal |
 | Fluxo de Exceção| 1 - inserir e-mail que já está em uso <br> 2 - A senha é muito fácil |  
 
 ## UC-02
@@ -34,11 +34,11 @@
 | --- | --- |
 | Identificação | Fazer login no sistema |
 | Função| Inserir os dados para acessar a conta e as funcionalidades do software |
-| Atores| Cliente e prestadores de serviço |
-| Pré-Condição| ter as informações cadastrados no banco de dados |
+| Atores| Cliente e prestador de serviço |
+| Pré-Condição| Ter as informações cadastrados no banco de dados |
 | Pós-Condição| Confirmar os dados e abrir a página principal do BICO |
-| Fluxo Principal| Selecionar o botão Login e inserir o e-mail e a senha correta vinculada à conta |
-| Fluxo Alternativo| Selecionar Continuar com conta Google, Inserir conta Google cadastrado no banco de dados |
+| Fluxo Principal| 1 - O cliente/prestador de serviço seleciona o botão Login <br> 2 - O cliente/prestador de serviço insere o e-mail e a senha correta vinculada à conta <br> 3 - O sistema permite o acesso ao aplicativo |
+| Fluxo Alternativo| 1 - O cliente/prestador de serviço seleciona "Continuar com conta Google" <br> 2 - O cliente/prestador de serviço insere a conta Google cadastrado no banco de dados <br> 3 - O sistema permite o acesso ao aplicativo |
 | Fluxo de Exceção| Mostrar "informações inválidas" caso erre a senha ou um e-mail sem cadastro |  
 
 ## UC-03
@@ -48,10 +48,10 @@
 | Função| Permitir que o cliente consiga solicitar um serviço no aplicativo |
 | Atores| Cliente |
 | Pré-Condição| Estar Logado |
-| Pós-Condição| Email de confirmação da solicitação do serviço e seus detalhes |
-| Fluxo Principal| 1 - O cliente seleciona Anunciar no menu principal <br>2 - O sistema mostra um menu para o cliente adicionar os dados da solicitação<br> 3 - O cliente insere os dados relacionados ao serviço que esta solicitando <br>4- O cliente aperta Cadastrar<br> 5 - O sistema mostra uma mensagem de sucesso e manda um e-mail para o cliente, detalhando o serviço listado |
+| Pós-Condição| E-mail de confirmação da solicitação do serviço e seus detalhes |
+| Fluxo Principal| 1 - O cliente seleciona Anunciar no menu principal <br> 2 - O sistema mostra um menu para o cliente adicionar os dados da solicitação <br> 3 - O cliente insere os dados relacionados ao serviço que esta solicitando <br> 4- O cliente aperta Cadastrar <br> 5 - O sistema mostra uma mensagem de sucesso e manda um e-mail para o cliente, detalhando o serviço listado |
 | Fluxo Alternativo|  |
-| Fluxo de Exceção| 1 - O cliente selecionar Anunciar no menu principal <br>2 - O cliente insere informações com caracteres não reconhecidos<br>3 - O sistema mostra uma mensagem de erro|    
+| Fluxo de Exceção| 1 - O cliente seleciona anunciar no menu principal <br> 2 - O cliente insere informações com caracteres não reconhecidos <br> 3 - O sistema mostra uma mensagem de erro|    
 
 ## UC-04
 | Categoria | Descrição |
