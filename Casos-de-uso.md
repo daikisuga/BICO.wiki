@@ -118,10 +118,10 @@
 | --- | --- |
 | Identificação | Realizar pagamento |
 | Função| Permitir que os clientes possam pagar pelo serviço que receberam |
-| Atores| Cliente, Prestador de serviço e Sistema de pagamento |
+| Atores| Cliente e Sistema de pagamento |
 | Pré-Condição| Estar logado, Serviço concluido, logado no sistema de pagamento |
 | Pós-Condição| Recibo do pagamento |
-| Fluxo Principal| 1 - Acessar o menu principal <br> 2 - Acessar um serviço <br> 3 - Após conclusão do serviço realizar o pagamento |
-| Fluxo Alternativo| 1 - Acessar o perfil de usuário <br> 2 - Acessar um serviço já realizado <br> 3 - acessar a descrição <br> 4 - Realizar o pagamento |
-| Fluxo de Exceção| Pagar um serviço não realizado ou aceito |  
+| Fluxo Principal| 1 - O cliente acessa o menu principal <br> 2 - O cliente acessa um serviço <br> 3 - O sistema retorna as informações do serviço <br> 4 - O cliente seleciona a opção "pagar" <br> 5 - O sistema retorna a página de seleção de pagamento <br> 6 - O cliente seleciona as informações desejadas <br> 7 - O sistema de pagamento retorna as informações de pagamento <br> 8 - O cliente realiza o pagamento |
+| Fluxo Alternativo| 1 - O cliente acessa o perfil de usuário <br> 2 - O cliente acessa um anúncio já realizado <br> 3 - O sistema retorna as informações do serviço <br> 4 - O cliente seleciona a opção "pagar" <br> 5 - O sistema retorna a página de seleção de pagamento <br> 6 - O cliente seleciona as informações desejadas <br> 7 - O sistema de pagamento retorna as informações de pagamento <br> 8 - O cliente realiza o pagamento |
+| Fluxo de Exceção| 1 - O cliente realiza um pagamento de um serviço que ainda não foi realizado ou não foi aceito |  
 
