@@ -56,15 +56,14 @@
 ## UC-04
 | Categoria | Descrição |
 | --- | --- |
-| Identificação | Aceitar um serviço |
-| Função| Confirmar a aceitação de um serviço |
-| Atores| Cliente e prestadores de serviço |
-| Pré-Condição| Estar logado |
-| Pós-Condição| Notificação para o cliente e prestador de serviço sobre a aceitação do serviço |
-| Fluxo Principal| 1 - O prestador de serviço visualiza algum tipo de serviço postado por um cliente <br> 2 - O sistema retorna as informações do serviço <br> 3 - O prestador de serviço observa descrição do serviço <br> 4 - O prestador de serviço aceita o serviço |
-| Fluxo Alternativo| 1 - O prestador de serviço seleciona a opção bicos <br> 2 - O prestador de serviço seleciona a filtragem de bicos <br> 3 - O prestador de serviço preenche um formulário com os dados procurados <br> 4 - O sistema retorna as informações de serviços que correspondem as informações procuradas <br> 5 - O prestador de serviço seleciona um dos serviços disponíveis <br> 6 - O sistema retorna os dados do serviço selecionado pelo prestador de serviço <br> 7 - O prestador de serviço aceita o serviço |
-| Fluxo de Exceção| A partir do ponto 2 do fluxo principal <br> 1 - Serviço acaba de ser aceito por outra pessoa, impossibilitando o prestador de serviço de aceitar o serviço. <br><br> A partir do ponto 6 do fluxo alternativo <br>  1 - Serviço acaba de ser aceito por outra pessoa, impossibilitando o prestador de serviço de aceitar o serviço. |   
-
+| Identificação | UC-04 Aceitar um serviço |
+| Função| Permitir que um serviço postado por um Cliente seja aceito por um Prestador de serviço |
+| Atores| Cliente  Prestador de serviço |
+| Pré-Condição| Prestador estar logado Cliente ter postado um serviço |
+| Pós-Condição| E-mail e notificação para o Cliente, avisando que alguém aceitou o serviço<br>Remover o serviço de ser visto por Prestadores de Serviço |
+| Fluxo Principal| 1-	O Prestador de serviço seleciona um serviço no menu principal<br>2-	O sistema mostra os dados do serviço<br>3-	O Prestador de serviço aceita o serviço|
+| Fluxo Alternativo|1-	O Prestador de serviço seleciona Bicos no menu principal<br>2-	O Prestador de serviço seleciona Filtragem de serviços<br>3-	O Prestador de serviço preenche os dados do serviço procurado<br>4-	O sistema mostra serviços relevantes, considerando os dados fornecidos<br>5-	O Prestador de serviço seleciona um serviço<br>6-	O sistema mostra dados do serviço selecionado<br>7-	O Prestador de serviço aceita o serviço | 
+| Fluxo Exceção| Começando do 2 do Fluxo principal ou 6 do Fluxo alternativo<br>1-	O Prestador de serviço aceita um serviço que já foi aceito por outro<br>2-	O sistema mostra uma mensagem de erro, avisando que o serviço já foi aceito por outro Prestador de serviço<br><br>Começando do 2 do Fluxo principal ou 6 do Fluxo alternativo<br>1-	O Prestador de serviço aceita um serviço de um Cliente banido<br>2-	O sistema mostra uma mensagem de erro, avisando que o Cliente que anunciou este serviço foi banido| 
 ## UC-05
 | Categoria | Descrição |
 | --- | --- |
