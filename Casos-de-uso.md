@@ -1,4 +1,4 @@
-1. # Diagrama de Casos de Uso  
+# Diagrama de Casos de Uso  
 
 ![Casos de uso](https://github.com/daikisuga/BICO/blob/main/CasosdeUsoBICO.png)  
 
@@ -67,14 +67,14 @@
 ## UC-05
 | Categoria | Descrição |
 | --- | --- |
-| Identificação | Avaliar |
-| Função| Avaliar Perfis de Prestador de Serviços e Cliente |
-| Atores| Prestador de Serviços, Cliente |
-| Pré-Condição| Estar Logado, Ter o outro perfil em seu histórico |
-| Pós-Condição| Nota do avaliado é atualizada |
-| Fluxo Principal| 1 - O Cliente e Prestador são pedidos para avaliar um ao outro no final do BICO|
-| Fluxo Alternativo| 1 - Cliente ou Prestador seleciona Bicos no menu principal<br>2 - Cliente ou Prestador seleciona Histórico<br>3 - O sistema mostra todos os BICOs onde o Cliente ou o Prestador fizeram parte<br>4 - O Cliente ou Prestador seleciona o BICO onde o perfil que quer avaliar está<br>5 - O sistema mostra mais detalhes sobre o BICO selecionado<br>6 - O Cliente ou Prestador seleciona o perfil a ser avaliado<br>7 - O sistema mostra mais detalhes sobre o perfil selecionado<br>8 - O Cliente ou Prestador seleciona a opção avaliar<br>9 - O sistema mostra a página de avaliação<br>10 - O Cliente ou Prestador insere uma nota e comentário opcional|
-| Fluxo de Exceção| 1 - A nota dada é 0 estrelas|  
+| Identificação | UC-05 Avaliar |
+| Função| Avaliar o perfil do Cliente e do Prestador de serviços |
+| Atores| Cliente e Prestador de serviço |
+| Pré-Condição| O Cliente/Prestador de serviço devem estar logados <br> O serviço já deve estar concluído |
+| Pós-Condição| Atualização da avaliação do perfil avaliado |
+| Fluxo Principal| 1 – O Sistema retorna ao Cliente/Prestador de serviço a página de avaliação após um serviço realizado <br> 2 – O Cliente/Prestador de serviço preenche o formulário com as informações necessárias <br> 3 – O cliente/Prestador de serviço confirma o envio do formulário de avaliação <br> 4 – O Sistema retorna que a avaliação foi enviada com sucesso |
+| Fluxo Alternativo| 1 – O Cliente/Prestador de serviço seleciona o “Bicos” na página principal <br> 2 – O sistema retorna as informações da página principal <br> 3 – O Cliente/Prestador de serviço seleciona a opção de histórico <br> 4 – O Sistema retorna as informações sobre os anúncios feitos/Serviços realizados <br> 5 – O Cliente/Prestador de serviço seleciona um anúncio/Serviço em especifico <br> 6 – O sistema retorna os detalhes do serviço <br> 7 – O Cliente/Prestador de serviço acessa o perfil que deseja avaliar <br> 8 – O sistema retorna o perfil selecionado <br> 9 – O Cliente/Prestador de serviço seleciona a opção de avaliar <br> 10 – O sistema retorna o formulário <br> 11 – O Cliente/Prestador de serviço preenche o formulário de avaliação <br> 12 – O Cliente/Prestador de serviço confirma o envio do formulário <br> 13 – O sistema retorna que a avaliação foi enviada com sucesso <br> |
+| Fluxo de Exceção| 1 - O Cliente/Prestador de serviço faz uma avaliação com 0 estrelas |  
 
 ## UC-06
 | Categoria | Descrição |
@@ -91,14 +91,13 @@
 ## UC-07
 | Categoria | Descrição |
 | --- | --- |
-| Identificação | Realizar denúncias |
-| Função| Denunciar usuários que não estão seguindo as regras do aplicativo |
+| Identificação | UC-07 Realizar denúncias |
+| Função| Realizar uma denúncia a um perfil infrator |
 | Atores| Cliente e Prestador de serviço |
-| Pré-Condição| Estar logado |
-| Pós-Condição| Notificação confirmando envio de denúncia |
-| Fluxo Principal| 1 - O cliente/prestador de serviço acessa um serviço já finalizado pelo histórico <br> 2 - O cliente/prestador de serviço acessa o perfil do cliente/prestador de serviço que deseja denunciar <br> 3 - O cliente/prestador de serviço preenche um formulário com as informações necessárias <br> 4 - O sistema retorna que a denúncia foi concluída |
-| Fluxo Alternativo| 1 - O cliente/prestador de serviço entra no perfil do cliente/prestador de serviço <br> 2 - O cliente/prestador de serviço seleciona a opção de denúncia <br> 3 - O cliente/prestador de serviço preencher as informações necessárias <br> 4 - O sistema retorna que a denuncia foi concluida |
-| Fluxo de Exceção| 1 - O cliente/prestador de serviço denúncia um cliente/prestador de serviço com quem nunca trabalhou |  
+| Pré-Condição| O Cliente/Prestador de serviço devem estar logados <br> Serviço já deve estar concluído |
+| Pós-Condição| Notificação de análise de denúncia |
+| Fluxo Principal| 1 – O Sistema retorna ao Cliente/Prestador de serviço a página de avaliação após um serviço realizado <br> 2 – O Cliente/Prestador de serviço seleciona a opção de denuncia <br> 3 – O sistema retorna o formulário de denúncia <br> 3 – O Cliente/Prestador de serviço preenche o formulário com as informações necessárias <br> 4 – O cliente/Prestador de serviço confirma o envio do formulário de denúncia <br> 5 – O Sistema retorna que a denúncia foi enviada com sucesso <br> |
+| Fluxo Alternativo| 1 – O Cliente/Prestador de serviço na página principal seleciona a opção “Perfil” <br> 2 – O sistema retorna as informações de perfil <br> 3 – O Cliente/Prestador de serviço seleciona a opção de histórico <br> 4 – O sistema retorna o histórico de anúncios/serviços já realizados <br> 5 – O Cliente/Prestador de serviço seleciona um anúncio/Serviço em especifico <br> 6 – O sistema retorna os detalhes do serviço <br> 7 – O Cliente/Prestador de serviço acessa o perfil que deseja denunciar <br> 8 – O sistema retorna o perfil selecionado <br> |  
 
 ## UC-08
 | Categoria | Descrição |
