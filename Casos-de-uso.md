@@ -103,14 +103,14 @@
 ## UC-08
 | Categoria | Descrição |
 | --- | --- |
-| Identificação | Visualizar histórico |
-| Função| Visualizar os serviços realizados |
-| Atores| Cliente e Prestador de serviço |
+| Identificação | UC-08 Visualizar histórico |
+| Função| Mostrar para Clientes seu histórico de serviços postados e mostrar para Prestadores de serviço seu histórico de serviços completos |
+| Atores| Cliente Prestador de Serviço |
 | Pré-Condição| Estar logado |
 | Pós-Condição|  |
-| Fluxo Principal| 1 - O cliente/prestador de serviço acessa o perfil pela página principal <br> 2 - O cliente/prestador de serviço acessa os trabalhos concluídos ou anúncios <br> 3 - O sistema retorna os trabalhos ou anúncios realizados |
+| Fluxo Principal| 1-	O Cliente/Prestador de serviço seleciona Bicos no menu principal<br>2-	O Cliente/Prestador de Serviço seleciona Histórico<br>3-	O sistema mostra os serviços postados para o Cliente, e retorna os serviços completos para o Prestador de Serviço|
 | Fluxo Alternativo|  |
-| Fluxo de Exceção| 1 - O cliente/prestador de serviço acessa o histórico sem ter realizado nenhum serviço |  
+| Fluxo de Exceção|  |  
 
 ## UC-09
 | Categoria | Descrição |
