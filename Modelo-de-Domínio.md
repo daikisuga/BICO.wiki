@@ -1,0 +1,1 @@
+![Modelo de Domínio](https://github.com/daikisuga/BICO/blob/main/Modelo%20de%20Dom%C3%ADnio/Captura%20de%20tela%202024-05-15%20195552.png)
