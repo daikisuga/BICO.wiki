@@ -110,7 +110,7 @@
 | Pós-Condição|  |
 | Fluxo Principal| 1-	O Cliente/Prestador de serviço seleciona Bicos no menu principal<br>2-	O Cliente/Prestador de Serviço seleciona Histórico<br>3-	O sistema mostra os serviços postados para o Cliente, e retorna os serviços completos para o Prestador de Serviço|
 | Fluxo Alternativo|  |
-| Fluxo de Exceção|  |  
+| Fluxo de Exceção| 3- Sistema tenta puxar os dados do histórico do ator;<br> 4- Sistema tem um erro inesperado e não consegue pegar os dados do Banco de Dados;<br>5-Ator visualizará a página com uma mensagem de erro;|  
 
 ## UC-09
 | Categoria | Descrição |
