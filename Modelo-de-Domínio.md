@@ -1,4 +1,4 @@
-![Modelo de Domínio](https://github.com/daikisuga/BICO/blob/main/Modelo%20de%20Dom%C3%ADnio/Captura%20de%20tela%202024-05-17%20183013.png)
+![Modelo de Domínio](https://github.com/daikisuga/BICO/blob/main/Modelo%20de%20Dom%C3%ADnio/image.png)
 
 
 # Dicionário de Dados <br>
